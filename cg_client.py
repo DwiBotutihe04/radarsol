@@ -112,6 +112,9 @@ def parse_top_holders(raw, source):
 
 class CoinGeckoClient:
     def __init__(self, api_key=None, mock=False, now=None):
+        if api_key is None and not os.environ.get("COINGECKO_API_KEY"):
+            from envload import load_dotenv
+            load_dotenv()
         self.api_key = api_key if api_key is not None else os.environ.get("COINGECKO_API_KEY")
         self.mock = mock
         self.now = now  # injeksi waktu untuk tes deterministik

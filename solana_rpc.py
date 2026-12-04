@@ -97,6 +97,9 @@ def parse_largest_accounts(raw, supply_ui):
 
 class SolanaInspector:
     def __init__(self, rpc_url=None, mock=False):
+        if rpc_url is None and not os.environ.get("SOLANA_RPC_URL"):
+            from envload import load_dotenv
+            load_dotenv()
         self.rpc_url = rpc_url or os.environ.get("SOLANA_RPC_URL") or DEFAULT_RPC
         self.mock = mock
         if mock:

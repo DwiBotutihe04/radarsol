@@ -34,6 +34,7 @@ python3 main.py brief --out brief.html
 python3 tests/test_risk_scorer.py
 python3 tests/test_parsers.py
 python3 tests/test_e2e_mock.py
+python3 tests/test_envload.py
 ```
 
 Tanpa `COINGECKO_API_KEY`, perintah live berhenti dengan pesan yang jelas
