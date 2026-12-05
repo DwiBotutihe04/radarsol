@@ -82,14 +82,22 @@ def test_live_without_key_degrades_gracefully():
         assert False, "harus melempar CoinGeckoError"
     except CoinGeckoError as e:
         assert "COINGECKO_API_KEY" in str(e) and "--mock" in str(e)
-    # CLI live scout tanpa key: exit code 2, pesan jelas, tanpa traceback
+    # CLI live scout tanpa key: exit code 2, pesan jelas, tanpa traceback.
+    # RADARSOL_NO_DOTENV mengisolasi tes dari .env lokal pengembang/juri —
+    # tanpa itu, load_dotenv memuat key asli dan scout live benar-benar jalan.
     old = os.environ.pop("COINGECKO_API_KEY", None)
+    old_no_dotenv = os.environ.get("RADARSOL_NO_DOTENV")
+    os.environ["RADARSOL_NO_DOTENV"] = "1"
     try:
         rc = cli.main(["scout"])
         assert rc == 2
     finally:
         if old is not None:
             os.environ["COINGECKO_API_KEY"] = old
+        if old_no_dotenv is None:
+            os.environ.pop("RADARSOL_NO_DOTENV", None)
+        else:
+            os.environ["RADARSOL_NO_DOTENV"] = old_no_dotenv
 
 
 if __name__ == "__main__":

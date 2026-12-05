@@ -14,8 +14,11 @@ def load_dotenv(path=None):
     """Muat .env ke os.environ (tanpa menimpa yang sudah ada).
 
     Mengembalikan dict nilai yang dimuat dari file. File yang tidak ada
-    bukan error — mode mock tetap jalan tanpa .env.
+    bukan error — mode mock tetap jalan tanpa .env. RADARSOL_NO_DOTENV=1
+    mematikan pemuatan (dipakai tes agar terisolasi dari .env lokal).
     """
+    if os.environ.get("RADARSOL_NO_DOTENV"):
+        return {}
     if path is None:
         path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
     loaded = {}
