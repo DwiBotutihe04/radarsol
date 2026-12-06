@@ -35,6 +35,7 @@ python3 tests/test_risk_scorer.py
 python3 tests/test_parsers.py
 python3 tests/test_e2e_mock.py
 python3 tests/test_envload.py
+python3 tests/test_watchlist.py
 ```
 
 Tanpa `COINGECKO_API_KEY`, perintah live berhenti dengan pesan yang jelas
@@ -142,6 +143,7 @@ risk_scorer.py   skor risiko transparan
 explainer.py     memo & brief teks Bahasa Indonesia
 brief_html.py    brief HTML satu file
 watchlist.py     watchlist mint + snapshot state + alert perubahan
+watchlist.example.json  template watchlist ter-track; state runtime ditulis ke watchlist.json (ter-gitignore, dibuat otomatis dari template)
 mock/fixtures.py fixture rekaman berbentuk respons asli (mode mock)
 tests/           tes offline (scorer, parser/inspector, e2e mock)
 docs/            contoh brief HTML hasil mode mock

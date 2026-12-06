@@ -1,0 +1,9 @@
+{
+  "liquidity_threshold_pct": 40.0,
+  "mints": [
+    "KSoLx7fQm2vR8nTb4Wc9pZd3Hj6Ys5Ag1Ue8Kq2Mn4",
+    "RUGx8kP3mN7vQ2wZ9tYb5Hc4Jd6Fs1Ag3Ue7Kq8Mn2P"
+  ],
+  "price_threshold_pct": 30.0,
+  "state": {}
+}

@@ -10,17 +10,26 @@ import json
 import os
 
 DEFAULT_PATH = os.path.join(os.path.dirname(__file__), "watchlist.json")
+EXAMPLE_PATH = os.path.join(os.path.dirname(__file__), "watchlist.example.json")
 DEFAULT = {"mints": [], "price_threshold_pct": 30.0,
            "liquidity_threshold_pct": 40.0, "state": {}}
 
 
+def _read(path):
+    with open(path) as f:
+        wl = json.load(f)
+    for k, v in DEFAULT.items():
+        wl.setdefault(k, v)
+    return wl
+
+
 def load(path=DEFAULT_PATH):
     if os.path.exists(path):
-        with open(path) as f:
-            wl = json.load(f)
-        for k, v in DEFAULT.items():
-            wl.setdefault(k, v)
-        return wl
+        return _read(path)
+    # watchlist.json adalah state runtime (ter-gitignore); clone segar
+    # mulai dari template watchlist.example.json yang ter-track.
+    if path == DEFAULT_PATH and os.path.exists(EXAMPLE_PATH):
+        return _read(EXAMPLE_PATH)
     return json.loads(json.dumps(DEFAULT))
 
 
