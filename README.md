@@ -149,7 +149,52 @@ docs/            contoh brief HTML hasil mode mock
 
 ## Screenshot
 
-_(menyusul: brief scout, memo token DITOLAK, memo token LOLOS, alert watchlist — diambil dari run live sebelum submit)_
+Semua screenshot lebar 1600 px, diambil 6 Des 2026. Caption membedakan
+run live (data CoinGecko + Solana RPC saat itu) dan mode mock (fixture
+rekaman) apa adanya.
+
+### 1. Brief scout live
+
+![Brief scout live RadarSol](docs/screenshots/01-scout-live.png)
+
+*Live run 6 Des 2026, diambil 01:25 UTC — bagian atas brief HTML dari
+`python3 main.py brief` (15 pool): konteks SOL $58.04 (+3.4% 24j) dan
+empat pool LOLOS teratas (WARDEN 23, Democat 23, Quantum AI 29,
+SPEED 34). Sumber pool: CoinGecko onchain megafilter. Inspeksi RPC
+dibatasi 10 mint per run demi kuota RPC publik; pool di luar batas itu
+dilabeli "inspector tidak dijalankan" dan dikenai poin ketidakpastian.*
+
+### 2. Memo cek token LOLOS
+
+![Memo cek token LOLOS](docs/screenshots/02-cek-lolos.png)
+
+*Live run 6 Des 2026, diambil 01:09 UTC — memo `cek` GUY
+(8RYp…pump), skor 31/100 LOLOS: data CoinGecko digabung pemeriksaan
+mint Solana RPC (Token-2022, mint authority dicabut, freeze authority
+tidak ada). Konsentrasi holder belum terindeks dan RPC membatasi
+getTokenLargestAccounts (HTTP 429) run ini — ketidakpastian itu
+dikenai +6 dan ditulis eksplisit, bukan ditebak.*
+
+### 3. Memo cek token DITOLAK
+
+![Memo cek token DITOLAK](docs/screenshots/03-cek-ditolak.png)
+
+*Mode mock (fixture rekaman) — memo `cek` RugRocket (RUGX) DITOLAK
+91/100: likuiditas kecil, konsentrasi top-10 71,5%, mint authority
+aktif. Dipakai karena live run 6 Des tidak menemukan token DITOLAK
+di dua scout (min likuiditas $1.000 dan $100); token berisiko
+tertinggi live hari itu WASPADA 51/100 (lihat
+docs/live-run-20261206.md).*
+
+### 4. Alert watchlist live
+
+![Alert watchlist RadarSol](docs/screenshots/04-watch-alert.png)
+
+*Live run 6 Des 2026 — alert `watch` pada recheck 01:26 UTC, 19 menit
+setelah baseline 01:07 UTC: MONY (C8rf…pump) harga +120,0% (ambang
+30%) dan likuiditas +121,1% (ambang 40%). GUY pada watchlist yang
+sama tidak menembus ambang. Data: CoinGecko + Solana RPC publik
+(read-only).*
 
 ## Lisensi & atribusi
 
