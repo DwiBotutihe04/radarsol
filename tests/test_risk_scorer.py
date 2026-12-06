@@ -131,6 +131,19 @@ def test_near_zero_volume_penalized():
     assert any("nyaris nol" in t for _, t in quiet["reasons"])
 
 
+def test_wash_ratio_not_stacked_on_dust_volume():
+    # Regresi live 7 Des 2026: pool debu (likuiditas $0,006, volume
+    # $0,26) kena +8 wash DAN +6 volume nyaris nol sekaligus.
+    dust = risk_scorer.score_pool(pool(liq=0.006, vol=0.26, buys=2),
+                                  token={"top10_pct": 15}, inspection=insp())
+    assert not any("wash" in t for _, t in dust["reasons"]), dust
+    assert any("nyaris nol" in t for _, t in dust["reasons"]), dust
+    # Volume absolut cukup besar: rasio wash tetap dihukum.
+    wash = risk_scorer.score_pool(pool(liq=1000, vol=9000, buys=50),
+                                  token={"top10_pct": 15}, inspection=insp())
+    assert any("wash" in t for _, t in wash["reasons"]), wash
+
+
 if __name__ == "__main__":
     test_clean_pool_lolos()
     test_mint_authority_is_biggest_single_penalty()
@@ -144,4 +157,5 @@ if __name__ == "__main__":
     test_known_stablecoin_permanent_delegate_not_hard_fail()
     test_concentration_missing_reason_names_rpc_limit()
     test_near_zero_volume_penalized()
+    test_wash_ratio_not_stacked_on_dust_volume()
     print("risk_scorer tests OK")

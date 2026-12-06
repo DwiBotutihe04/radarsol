@@ -36,6 +36,8 @@ python3 tests/test_parsers.py
 python3 tests/test_e2e_mock.py
 python3 tests/test_envload.py
 python3 tests/test_watchlist.py
+python3 tests/test_pairwise.py
+python3 tests/test_main_pool.py
 ```
 
 Tanpa `COINGECKO_API_KEY`, perintah live berhenti dengan pesan yang jelas

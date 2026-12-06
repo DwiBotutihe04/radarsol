@@ -63,6 +63,23 @@ def cmd_scout(mock, limit, min_liq):
     print(explainer.brief_scout(scored, fetched_at=_now_iso(), sol=sol))
 
 
+def _pick_main_pool(found, mint):
+    """Pilih pool utama dari hasil search: likuiditas tertinggi.
+
+    Hasil search/pools tidak terurut likuiditas — live run 7 Des 2026
+    menemukan cek TESLA memilih pool meteora berlikuiditas $0,006
+    padahal pool pumpswap-nya $11.613, sehingga skor cek (57) jauh
+    lebih buruk dari skor scout (34) untuk token yang sama. Pool
+    dengan base_mint == mint didahulukan; di antaranya likuiditas
+    terbesar menang (None diperlakukan paling kecil).
+    """
+    if not found:
+        return None
+    base = [p for p in found if p.get("base_mint") == mint]
+    candidates = base or found
+    return max(candidates, key=lambda p: p.get("liquidity_usd") or -1)
+
+
 def cmd_cek(mock, mint):
     if not is_valid_mint(mint):
         print("Alamat mint tidak valid (harus base58 32–44 karakter). "
@@ -76,7 +93,7 @@ def cmd_cek(mock, mint):
         token = cg.token(mint)
         holders = cg.top_holders(mint)
         found = cg.search_pools(mint)
-        pool = found[0] if found else None
+        pool = _pick_main_pool(found, mint)
     except CoinGeckoError as e:
         cg_note = str(e)
     if token is None and pool is None and not (inspection and inspection.get("available")):

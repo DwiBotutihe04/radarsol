@@ -114,7 +114,12 @@ def score_pool(pool, token=None, inspection=None, top_holders=None):
 
     # ---- volume vs likuiditas (indikasi wash/manipulasi) ----
     vol = pool.get("volume_24h_usd")
-    if vol is not None and liq:
+    # Rasio wash hanya bermakna bila volume absolut cukup besar:
+    # live run 7 Des 2026 pool debu (likuiditas $0,006, volume $0,26)
+    # kena +8 wash (rasio 43x) DAN +6 volume nyaris nol sekaligus —
+    # dua sinyal bertentangan untuk fakta yang sama. Volume <$100
+    # cukup dihukum sekali sebagai pool sepi di bawah.
+    if vol is not None and liq and vol >= 100:
         ratio = vol / liq
         if stable_kind == "known":
             # Pool stablecoin berputar cepat karena arbitrase peg;
