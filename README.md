@@ -117,6 +117,32 @@ Token bersimbol mirip stablecoin dengan mint tak dikenal tidak dipercaya:
 yang sama juga menemukan pool bervolume 24j $3–$6 terskor setara pool
 aktif — kini volume nyaris nol (<$100) dikenai +6.
 
+## Status run terakhir (7 Des 2026)
+
+Live run 07:31–07:55 WITA: scout menilai 14 pool baru (SOL $60,87, +8,7%
+hari itu), brief memuat 17 pool dengan 2 lolos filter risiko (MINT,
+PIXELBOTS), watch melakukan 3x cek ulang tanpa alert ambang. Temuan
+lapangan: pool TESLA kehilangan likuiditas dari $11.613 menjadi nyaris
+nol dalam ±20 menit (harga −98%) — pola rug pool baru yang tertangkap
+memo watch secara live. Dua perbaikan dari run ini: penalti wash
+trading kini mensyaratkan volume absolut ≥$100 (tidak lagi menumpuk di
+pool debu), dan pemilihan pool utama kini berdasarkan likuiditas
+tertinggi. Suite tes: 36/36 hijau, termasuk 19/19 kasus pairwise PICT
+(31.104 kombinasi → 19 kasus, 355/355 pasangan terverifikasi) dan tes
+regresi untuk kedua perbaikan di atas.
+
+## Studi kasus: keruntuhan TESLA (7 Des 2026)
+
+Pool TESLA muncul dengan likuiditas $11.613 — cukup besar untuk
+terlihat meyakinkan di pemindaian awal. Dalam ±20 menit likuiditasnya
+runtuh ke nyaris nol dan harga jatuh 98%. RadarSol tidak
+merekomendasikan pool ini: memo watch mencatat keruntuhannya secara
+live, dan brief menandainya sebagai pola rug pool baru. Kasus ini
+menunjukkan kenapa RadarSol memisahkan scout (menemukan), cek
+(menyaring), dan watch (mengawasi perubahan) — likuiditas sesaat bukan
+bukti keamanan; yang penting adalah apakah likuiditas itu bertahan
+saat diawasi.
+
 ## Built from 1 Dec
 
 RadarSol dibangun selama build window hackathon (mulai 1 Des 2026) sebagai
