@@ -10,6 +10,10 @@ menandatangani transaksi, tidak memegang dana, dan tidak memberi saran
 keuangan. Skor risikonya adalah saringan awal yang transparan — setiap
 poin punya alasan tertulis.
 
+**Demo video (90 detik):** https://youtu.be/k33Wef9CDCU — live run
+9 Des 2026 (watch alert +65,2%, empat pool klon nama $SUPERNOVA) plus
+rekaman live run 7 Des (pool TESLA runtuh 98% dalam ±20 menit).
+
 ## Menjalankan
 
 Butuh Python 3.10+. Tidak ada dependensi di luar standard library.
