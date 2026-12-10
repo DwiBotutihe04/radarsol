@@ -42,11 +42,15 @@ python3 tests/test_envload.py
 python3 tests/test_watchlist.py
 python3 tests/test_pairwise.py
 python3 tests/test_main_pool.py
+python3 tests/test_dexpaprika.py
 ```
 
 Tanpa `COINGECKO_API_KEY`, perintah live berhenti dengan pesan yang jelas
 (bukan crash) dan menyarankan `--mock`. Perintah `cek` tetap berguna tanpa
 key CoinGecko: memo-nya berjalan mode RPC-only dan dilabeli demikian.
+`DEXPAPRIKA_API_KEY` bersifat opsional: sumber kedua DexPaprika berjalan
+keyless dengan kuota anonim terbatas; key gratis (100rb request/bulan,
+tanpa kartu) menaikkan kuotanya.
 
 ## Perintah
 
@@ -79,6 +83,43 @@ CoinGecko di `mock/fixtures.py` dan selalu dilabeli `[mock fixture]`.
 
 Data pasar disediakan oleh CoinGecko. Atribusi tampil di setiap output
 CLI dan brief HTML.
+
+## Sumber data kedua: DexPaprika (pilot 10 Des 2026)
+
+RadarSol punya celah yang kami temukan sendiri di live run 7 Des: scout
+hanya secepat indeksasi CoinGecko — pool yang belum masuk indeks
+CoinGecko tidak terlihat sama sekali. Pilot 10 Des menambahkan
+**DexPaprika** sebagai sumber kedua yang mengindeks pool langsung dari
+chain (11 DEX Solana termasuk PumpSwap):
+
+| Endpoint | Dipakai untuk |
+|---|---|
+| `GET /networks/solana/pools/search` (order_by=created_at) | Pool terbaru versi DexPaprika untuk digabung ke scout |
+| `GET /networks/solana/pools/search?token_address=` | Cek silang pool satu mint pada perintah `cek` |
+
+Aturan gabungnya (`pool_merge.py`) transparan dan dilabeli per pool di
+setiap output:
+
+- Pool yang sama di kedua sumber digabung satu — angka CoinGecko yang
+  dipakai untuk skor, angka DexPaprika disimpan sebagai cek silang;
+  selisih likuiditas >30% ditampilkan eksplisit, bukan disembunyikan.
+- Pool yang **hanya** ada di DexPaprika tetap masuk scout berlabel
+  "DexPaprika saja — belum terindeks CoinGecko". Inilah penutup celah
+  indeksasi: pool seperti itu kini tetap diskor (dari data pool
+  DexPaprika + pemeriksaan RPC), bukan hilang dari radar.
+- Bila DexPaprika tidak terjangkau (kuota anonim habis, API down),
+  scout lanjut berbasis CoinGecko dan ketiadaan sumber kedua dinyatakan
+  di output. Tidak ada crash, tidak ada angka karangan.
+
+Batas jujur pilot ini: tier keyless/gratis DexPaprika tidak melihat
+pool berumur <1 jam (pool semuda itu hanya tampil di plan berbayar),
+jadi sumber kedua menutup celah indeksasi untuk pool berumur ≥1 jam;
+pool menit-pertama tetap wilayah CoinGecko + RPC. Key gratis opsional
+lewat `DEXPAPRIKA_API_KEY` di `.env` (header `Authorization` tanpa
+skema Bearer). Mode mock memuat fixture DexPaprika berbentuk respons
+asli — termasuk satu pool khusus-DexPaprika dan satu divergensi
+likuiditas — sehingga jalur gabungnya teruji offline di
+`tests/test_dexpaprika.py`.
 
 ## How Solana is used
 
@@ -170,6 +211,8 @@ Bahasa Indonesia yang tidak mengarang angka, dan pola tes plain-assert.
 ```
 main.py          CLI (scout/cek/watch/brief, --mock)
 cg_client.py     klien CoinGecko onchain + parser + fallback
+dexpaprika_client.py  klien DexPaprika (sumber kedua) + parser
+pool_merge.py    gabung/dedupe dua sumber + label + cek silang divergensi
 solana_rpc.py    inspector mint read-only + parser Token-2022
 risk_scorer.py   skor risiko transparan
 explainer.py     memo & brief teks Bahasa Indonesia
@@ -232,6 +275,7 @@ sama tidak menembus ambang. Data: CoinGecko + Solana RPC publik
 
 ## Lisensi & atribusi
 
-Data pasar: CoinGecko. Pemeriksaan chain: Solana RPC publik (read-only).
-RadarSol tidak berafiliasi dengan CoinGecko, Solana Foundation, atau
-Superteam. Bukan saran keuangan.
+Data pasar: CoinGecko (utama) + DexPaprika (sumber kedua, read-only).
+Pemeriksaan chain: Solana RPC publik (read-only).
+RadarSol tidak berafiliasi dengan CoinGecko, DexPaprika, Solana
+Foundation, atau Superteam. Bukan saran keuangan.

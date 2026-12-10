@@ -11,6 +11,8 @@ MINT_RUG = "RUGx8kP3mN7vQ2wZ9tYb5Hc4Jd6Fs1Ag3Ue7Kq8Mn2P"     # RugRocket — min
 MINT_FEETRAP = "FEEt9mQ4vR7nTb3Wc8pZd5Hj2Ys6Ag9Ue1Kq4Mn7P3"  # FeeTrap — Token-2022 permanent delegate
 MINT_FREEZE = "FRZb5nQ8vR2mTb7Wc3pZd9Hj4Ys6Ag1Ue8Kq5Mn3P7"   # BananaPool — freeze authority hidup
 MINT_TINY = "TNYc3mQ7vR9nTb2Wc5pZd8Hj4Ys6Ag1Ue9Kq3Mn7P5"     # TinyLaunch — likuiditas sangat kecil
+MINT_DXONLY = "DXon1y9mQ4vR7nTb3Wc8pZd5Hj2Ys6Ag9Ue1Kq4Mn7"   # DxOnly — hanya terlihat di DexPaprika
+WSOL = "So11111111111111111111111111111111111111112"
 
 POOLS_RAW = {
     "data": [
@@ -216,6 +218,60 @@ TOP_HOLDERS_RAW = {
 }
 
 SIMPLE_PRICE_RAW = {"solana": {"usd": 182.45, "usd_24h_change": 2.31}}
+
+# Bentuk respons DexPaprika GET /networks/solana/pools/search (rekaman contoh).
+# Berisi: pool KSOL yang sama dengan fixture CoinGecko (alamat identik,
+# likuiditas mirip), pool RUGX yang sama tetapi likuiditas DexPaprika jauh
+# berbeda (cek silang divergen), dan pool DxOnly yang TIDAK ada di fixture
+# CoinGecko — penutup celah indeksasi yang diuji mode mock.
+DX_POOLS_RAW = {
+    "results": [
+        {
+            "id": "PoolClean111111111111111111111111111111",
+            "dex_id": "raydium", "dex_name": "Raydium", "chain": "solana",
+            "created_at": "2026-12-02T06:00:00Z",
+            "volume_usd_24h": 405000.0, "transactions_24h": 1490,
+            "price_usd": 0.004205, "price_change_percentage_24h": 12.1,
+            "liquidity_usd": 84000.0,
+            "tokens": [
+                {"id": MINT_CLEAN, "name": "KucingSol", "symbol": "KSOL",
+                 "chain": "solana", "decimals": 6},
+                {"id": WSOL, "name": "Wrapped SOL", "symbol": "SOL",
+                 "chain": "solana", "decimals": 9},
+            ],
+        },
+        {
+            "id": "PoolRug11111111111111111111111111111111",
+            "dex_id": "pumpswap", "dex_name": "PumpSwap", "chain": "solana",
+            "created_at": "2026-12-03T14:00:00Z",
+            "volume_usd_24h": 91000.0, "transactions_24h": 805,
+            "price_usd": 0.000030, "price_change_percentage_24h": 205.0,
+            "liquidity_usd": 5200.0,
+            "tokens": [
+                {"id": MINT_RUG, "name": "RugRocket", "symbol": "RUGX",
+                 "chain": "solana", "decimals": 6},
+                {"id": WSOL, "name": "Wrapped SOL", "symbol": "SOL",
+                 "chain": "solana", "decimals": 9},
+            ],
+        },
+        {
+            "id": "PoolDxOnly1111111111111111111111111111111",
+            "dex_id": "pumpswap", "dex_name": "PumpSwap", "chain": "solana",
+            "created_at": "2026-12-03T10:00:00Z",
+            "volume_usd_24h": 8400.0, "transactions_24h": 64,
+            "price_usd": 0.000210, "price_change_percentage_24h": 38.0,
+            "liquidity_usd": 6400.0,
+            "tokens": [
+                {"id": MINT_DXONLY, "name": "DxOnly", "symbol": "DXON",
+                 "chain": "solana", "decimals": 6},
+                {"id": WSOL, "name": "Wrapped SOL", "symbol": "SOL",
+                 "chain": "solana", "decimals": 9},
+            ],
+        },
+    ],
+    "has_next_page": False,
+    "next_cursor": None,
+}
 
 SPL_TOKEN_PROGRAM = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
 TOKEN_2022_PROGRAM = "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"

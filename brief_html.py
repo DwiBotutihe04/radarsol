@@ -2,6 +2,7 @@
 
 import html
 
+import pool_merge
 from explainer import ATTRIBUTION, fmt_age, fmt_pct, fmt_usd
 
 CSS = """
@@ -29,11 +30,12 @@ def _card(s):
 <p class="meta">Likuiditas {fmt_usd(p.get('liquidity_usd'))} · Volume 24j {fmt_usd(p.get('volume_24h_usd'))}
 · Umur {fmt_age(p.get('age_hours'))} · Harga {fmt_usd(p.get('price_usd'))} ({fmt_pct(p.get('price_change_24h_pct'))})</p>
 <ul>{reasons or '<li>Tidak ada faktor risiko terdeteksi saringan awal</li>'}</ul>
+<p class="meta">Sumber: {html.escape(pool_merge.source_label(p))}</p>
 <p class="mono">Mint: {html.escape(str(p.get('base_mint')))}<br>Pool: {html.escape(str(p.get('pool_address')))} ({html.escape(str(p.get('dex')))})</p>
 </div>"""
 
 
-def render_brief(scored, fetched_at="", sol=None, mock=False):
+def render_brief(scored, fetched_at="", sol=None, mock=False, dx_note=None):
     sol_line = ""
     if sol and sol.get("usd") is not None:
         sol_line = (f"<p class=\"meta\">Konteks: SOL {fmt_usd(sol['usd'])} "
@@ -41,6 +43,9 @@ def render_brief(scored, fetched_at="", sol=None, mock=False):
     mock_note = " · MODE MOCK (data rekaman)" if mock else ""
     cards = "\n".join(_card(s) for s in scored) or "<p>Tidak ada pool lolos saringan run ini.</p>"
     src = scored[0]["pool"].get("source", "") if scored else ""
+    dx_line = (f"<p class=\"meta\">Catatan: sumber kedua DexPaprika tidak "
+               f"tersedia run ini ({html.escape(dx_note)}) — brief berbasis "
+               f"CoinGecko saja.</p>") if dx_note else ""
     return f"""<!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -49,6 +54,7 @@ def render_brief(scored, fetched_at="", sol=None, mock=False):
 <h1>RadarSol — Brief Scout</h1>
 <p class="sub">Pool Solana terbaru, terurut risiko terendah · diambil {html.escape(fetched_at)}{mock_note}</p>
 {sol_line}
+{dx_line}
 {cards}
 <footer>Sumber: {html.escape(src)}<br>{html.escape(ATTRIBUTION)}<br>
 Skor risiko adalah saringan awal transparan, bukan saran keuangan. RadarSol tidak melakukan transaksi apa pun.</footer>

@@ -5,7 +5,10 @@ data; angka yang hilang ditulis "tidak ada data", tidak pernah ditebak.
 Setiap blok angka ditutup baris sumber + atribusi CoinGecko.
 """
 
-ATTRIBUTION = "Data pasar: CoinGecko. Pemeriksaan chain: Solana RPC publik (read-only)."
+import pool_merge
+
+ATTRIBUTION = ("Data pasar: CoinGecko (utama) + DexPaprika (sumber kedua, "
+               "read-only). Pemeriksaan chain: Solana RPC publik (read-only).")
 
 
 def fmt_usd(v):
@@ -65,6 +68,7 @@ def memo_cek(token, inspection, score, pool=None, top_holders=None, fetched_at="
                      f"likuiditas {fmt_usd(pool.get('liquidity_usd'))} | "
                      f"umur {fmt_age(pool.get('age_hours'))} | "
                      f"perubahan 24j {fmt_pct(pool.get('price_change_24h_pct'))}")
+        lines.append(f"Sumber pool: {pool_merge.source_label(pool)}")
     lines.append("")
     lines.append("Pemeriksaan chain (Solana RPC, read-only):")
     if inspection and inspection.get("available"):
@@ -105,7 +109,7 @@ def memo_cek(token, inspection, score, pool=None, top_holders=None, fetched_at="
     return "\n".join(lines)
 
 
-def brief_scout(scored, fetched_at="", sol=None):
+def brief_scout(scored, fetched_at="", sol=None, dx_note=None):
     """Brief scout: pool baru terurut risiko terendah dulu."""
     lines = ["RADARSOL SCOUT — pool Solana terbaru, terurut risiko terendah", ""]
     if sol and sol.get("usd") is not None:
@@ -124,7 +128,11 @@ def brief_scout(scored, fetched_at="", sol=None):
         for t in top_reasons:
             lines.append(f"   - {t}")
         lines.append(f"   Mint: {p.get('base_mint')} | Pool: {p.get('pool_address')} ({p.get('dex')})")
+        lines.append(f"   Sumber: {pool_merge.source_label(p)}")
     lines.append("")
+    if dx_note:
+        lines.append(f"Catatan: sumber kedua DexPaprika tidak tersedia run ini "
+                     f"({dx_note}) — scout di atas berbasis CoinGecko saja.")
     if scored:
         lines.append("Sumber: " + scored[0]["pool"].get("source", "")
                      + (f" • diambil {fetched_at}" if fetched_at else ""))
