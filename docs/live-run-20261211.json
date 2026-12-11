@@ -1,0 +1,2488 @@
+{
+  "fetched_at_utc": "2026-12-11 02:04 UTC",
+  "sol_usd": {
+    "usd": 58.05,
+    "change_24h_pct": -4.443202688379691,
+    "source": "CoinGecko onchain simple/price"
+  },
+  "counts": {
+    "cg": 15,
+    "dx": 100,
+    "both": 0,
+    "dx_only": 100,
+    "cg_only": 15,
+    "divergence_flagged_gt30": 0
+  },
+  "divergences": [],
+  "dx_only_pools": [
+    {
+      "pool_address": "GaKqryxU5w1NMLv5CfJ3EujH4XzXda46wx7XXYei2ujz",
+      "name": "SOL / Rocket Cat",
+      "dex": "PumpSwap",
+      "base_mint": "4k8VDSj7bfYmD6nGPH5hEsV7Kw2FusVfNLHjBjJVbycW",
+      "base_symbol": "Rocket Cat",
+      "price_usd": 7.463995378727193e-05,
+      "liquidity_usd": 60739.178339569975,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 268706.7365270159,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 0.9986175513888889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "GBdTHCB8f3tqczGtvCXGAYwg8hJvVxc4LoKVd2a7ikTM",
+      "name": "SOL / HNDL",
+      "dex": "PumpSwap",
+      "base_mint": "G6Gas69GuXhD5UQdZTDNhBFnmvvtsSmiSWiUoQRNDfT",
+      "base_symbol": "HNDL",
+      "price_usd": 6.845419150265025e-05,
+      "liquidity_usd": 99441.55808599282,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 3308252.7628779034,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0000064402777777,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "3J8QzZoqdMcPd3nTHpDSAG3nxR1GFSR21JiKEa8PTy5G",
+      "name": "MOONCAT / WBTC",
+      "dex": "Meteora DAAM V2",
+      "base_mint": "BF6QZd1yM5RYVCkgqBpWzaNZemrcU3vnNWVx63WhETCH",
+      "base_symbol": "MOONCAT",
+      "price_usd": 1.1950592063188277e-06,
+      "liquidity_usd": 2314.518656698526,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 28833.707525784794,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0025064402777777,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "D2pUwfp6SMcGxaSbaHrWzbsCPakJNvF2ABZzqH4gWk9H",
+      "name": "MOONCAT / SOL",
+      "dex": "Meteora",
+      "base_mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "base_symbol": "MOONCAT",
+      "price_usd": 0.000112712559288,
+      "liquidity_usd": 28634.29070331257,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 919.2975261964247,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.003617551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "5YXU4Y91hZBi96XT55adc4SCbJVDBY5uxPTKJGjZmCof",
+      "name": "USDC / POF",
+      "dex": "Pump.fun",
+      "base_mint": "H8NNcvRQxZ8as4dXEVsmMGosauKym66A43nNiGupump",
+      "base_symbol": "POF",
+      "price_usd": 1.2405318684345022e-05,
+      "liquidity_usd": 7586.26792142034,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 37984.683690340586,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0055619958333333,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "5rDnXVqdbkxRVoDHAMQqrpRAiWTFJF9HRkdXstMkEcLj",
+      "name": "WBTC / MOONCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47174.610394685355,
+      "liquidity_usd": 2804.448411260023,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 2692.787956837745,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.006117551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "Bv85tCcnvZarkSvdvcNmocsgG1EQadVrVBADTXXBinba",
+      "name": "SOL / CLAVTOSHI",
+      "dex": "PumpSwap",
+      "base_mint": "E8Kp1ACyieypUaqpUjsLb1uPggZpBk9ogaLCw3jF1LVD",
+      "base_symbol": "CLAVTOSHI",
+      "price_usd": 2.4372336423710795e-05,
+      "liquidity_usd": 23617.28779329182,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 39349.92078028824,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0111175513888888,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "EonnAjk8bDaP4Ev1ZbYwh49K4t59d4Ce75kiJyWALL59",
+      "name": "WBTC / MOONCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47335.11744534625,
+      "liquidity_usd": 9370.133458011496,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 123370.6215958537,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0111175513888888,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "8DSHytTizVncwZYWmsSvGdK8KgaVjFNzrZp2HyTjjeNe",
+      "name": "FSD INSANE / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "DPc9AcsVCkAK7NDVbAmAbKkWToGQumMwqe2kpXFZpump",
+      "base_symbol": "FSD INSANE",
+      "price_usd": 1.133216533585541e-06,
+      "liquidity_usd": 1154.141052673787,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 33372.31894273592,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0163953291666667,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "BGCFDVo3dSZR5e8wvoxs2jEZbSHDveCqQ4XxMMzvW6Sd",
+      "name": "SOL / CT",
+      "dex": "Pump.fun",
+      "base_mint": "CUBdR6cHak5t41vKW576cQrVDUX3D5KVez4Avqu5pump",
+      "base_symbol": "CT",
+      "price_usd": 1.7260025766788254e-06,
+      "liquidity_usd": 1400.5430975865272,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 3628.810349012383,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0180619958333332,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "C4jbV4mwBjywPiMEp2cdzukkwRdaRKLZhCTZRCxBDu3y",
+      "name": "MOONCAT / WBTC",
+      "dex": "Meteora DBC",
+      "base_mint": "BF6QZd1yM5RYVCkgqBpWzaNZemrcU3vnNWVx63WhETCH",
+      "base_symbol": "MOONCAT",
+      "price_usd": 2.671439587501366e-05,
+      "liquidity_usd": 5566.232954072457,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 820.4389349485336,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0269508847222222,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "E73AjnwS5VdCVosK2xKMj8PxMGH1Zzw9C9Vszw5cuFqw",
+      "name": "WBTC / MCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47342.397038860676,
+      "liquidity_usd": 2604.9628588558276,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 465.62959380047243,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0338953291666666,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+      "name": "MOONCAT / WBTC",
+      "dex": "PumpSwap",
+      "base_mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "base_symbol": "MOONCAT",
+      "price_usd": 0.00016092022885689993,
+      "liquidity_usd": 65747.4802957966,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 251614.00989207163,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.036117551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "4nD25K1FMtN3skjnVKFC9qVsRFS5UddUYnCYD9gVDtL6",
+      "name": "SOL / Amba",
+      "dex": "Pump.fun",
+      "base_mint": "gvKEm1bUuURn8tzxQge5opbK4KZfquKHhUrdY6fpump",
+      "base_symbol": "Amba",
+      "price_usd": 1.759406552505178e-06,
+      "liquidity_usd": 1393.1316913172948,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 2832.31843488702,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0394508847222221,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FKJ1SDKY9oMW4J9jvt5MDYrS3gxaG4e2swstyr6A9u6E",
+      "name": "MOONCAT / WBTC",
+      "dex": "PumpSwap",
+      "base_mint": "G5gZzvvEy2XndZTwhGMh4BbMavfviMt15REivFXdpump",
+      "base_symbol": "MOONCAT",
+      "price_usd": 9.92276027639707e-06,
+      "liquidity_usd": 7394.952790251868,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 340267.9957094922,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0447286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "GDjXie7oVjbrKU1JkfweyC3mVEJPxrzoddAK48mgYJU4",
+      "name": "WBTC / MOONCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47218.86093202816,
+      "liquidity_usd": 2719.293572860269,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 22471.013402891484,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0447286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "DDBCfHyxh3uuvdD6LbtMNeiSgmZPKSJYQSfWvbzMQ5yu",
+      "name": "WBTC / MOONCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47381.77759627543,
+      "liquidity_usd": 9370.915319048641,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 28148.62332982522,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0447286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "2EmqsPvCtUyzD5NDkqUR4GqCqoSinSxtbxQGx4SbFRLs",
+      "name": "WBTC / MCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47218.89973875492,
+      "liquidity_usd": 2692.1679929278894,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 7052.269104292319,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0450064402777777,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "7xHi5rBq8wMZywfZNwYfj3Q1SHMjJmbuQMj13fCyHb4a",
+      "name": "SOL / DRAWLINE",
+      "dex": "Pump.fun",
+      "base_mint": "FL82tF41VVEMgKJaE48Kj14yS6RY9yrt29Nq8pajLine",
+      "base_symbol": "DRAWLINE",
+      "price_usd": 7.651417256772533e-06,
+      "liquidity_usd": 1349.9563451127224,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 29369.43631178638,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0463953291666668,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "89HbNEBv72TJTJN1UXem6o4GBiXWvV2sUaKQnHf8PaFx",
+      "name": "WBTC / MOONCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47199.55812240526,
+      "liquidity_usd": 3268.6681732954326,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 5051.582552892403,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.048617551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "2G6wmkpjePd3FuiQwX5LzytAuLxuyvAW5NRsTar1EJcD",
+      "name": "SOL / HATCAT",
+      "dex": "PumpSwap",
+      "base_mint": "5JrKEoghxusx6nJ7ujzc77GJoZxAZ4Aaz3FTCdKYmgVc",
+      "base_symbol": "HATCAT",
+      "price_usd": 8.347074789444268e-05,
+      "liquidity_usd": 150660.80819112484,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 4289569.638869113,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0527842180555556,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "6A1F5z29HQ3XbJzyWnTJkrUuhhzXDCPLLVijXYrSHNVW",
+      "name": "WBTC / MOONCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47355.90240327261,
+      "liquidity_usd": 9370.785069253114,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 17919.62115203282,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0527842180555556,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "4xz5KBpFrTGsAgXXa7WaVCeBScPNpoeow7HSume3Qpxz",
+      "name": "WBTC / MOONCAT",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47209.51172846448,
+      "liquidity_usd": 4704.351704361167,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 80981.84296256422,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0566731069444444,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "CyiVtYf8Mot1jHbxC7G1tJtD6fngTxDyAYn35U8vhgVD",
+      "name": "WBTC / BITCORN",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47424.30641186809,
+      "liquidity_usd": 2673.1939857085476,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 21840.98307547194,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0650064402777777,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "HSABNUtUymWBhBjwNUPvMMesPdsPxYhPKKUtpmwiFPcF",
+      "name": "SOL / SOLucky",
+      "dex": "Pump.fun",
+      "base_mint": "2KmaXdgcksF3ZHPgtbiL1u7ExwZWyojA165Tm2xUpump",
+      "base_symbol": "SOLucky",
+      "price_usd": 1.655211795014827e-06,
+      "liquidity_usd": 1312.714098062988,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1518.5980162220608,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.076117551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FaLWLyoGqQVcXRWe2iD5ge32fESeUH3JNUH6Ytf3AUBA",
+      "name": "SOL / Thanyarat",
+      "dex": "Pump.fun",
+      "base_mint": "Cn2crtvkUPB5NMVGsmHsAskdDswPeJ8wdd2vFgi4pump",
+      "base_symbol": "Thanyarat",
+      "price_usd": 1.871144686416642e-06,
+      "liquidity_usd": 1491.8750029907035,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1742.7872084833687,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0797286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "CMWC3UbFfKuSwbBxVg7vLSU3KzA2gF6VfiEzsGHVp934",
+      "name": "Starknet / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "DDLfkTpoHxWjQkWLNNgErVaoPKGs9LJudMSDyes5PWFH",
+      "base_symbol": "Starknet",
+      "price_usd": 5.08929135699678e-05,
+      "liquidity_usd": 14032.795606354888,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 18016.128132054506,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0819508847222221,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "6US1ZDYKr5QSTgFQdLB7zE5duYaF3vWGAkXKaVRbnVEZ",
+      "name": "SOL / QuantBULL",
+      "dex": "PumpSwap",
+      "base_mint": "KSEJKLJyzVeLF3kadnwLV1WfTodRpofgYCJuoGwfk3w",
+      "base_symbol": "QuantBULL",
+      "price_usd": 5.485603503665455e-05,
+      "liquidity_usd": 93526.96576407287,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 3992737.6085191383,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0838953291666666,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FC4HgMdwXJfREkkSGizziLt9qdwNKbdvVuoxuZwLLsRU",
+      "name": "SOL / SOLucky",
+      "dex": "Pump.fun",
+      "base_mint": "GmkL47Q9KHtioeceb3HAkwgsh4H7ALiq4Uu1Jv23pump",
+      "base_symbol": "SOLucky",
+      "price_usd": 1.65312051916003e-06,
+      "liquidity_usd": 1318.417890821312,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 152.13752670159607,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0875064402777779,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FSEAWuEJmwod6wdRknzBPdDMj9T5JQU2mvGFMb5E34YB",
+      "name": "SOL / BITBUX",
+      "dex": "PumpSwap",
+      "base_mint": "2SoL1xGBARb5JGHY2Vu5qhDosdQTgzc7f9xEAtRys6GV",
+      "base_symbol": "BITBUX",
+      "price_usd": 7.638822786261632e-05,
+      "liquidity_usd": 124195.29655979277,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 6046801.666174592,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.0905619958333332,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FjQkytRSj6QiBL5UdGHtKD5zmkgqPL2Wyhwyk2wdxx5W",
+      "name": "NBR / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "4vfZsszzBBMADVBzQMzWm1FmswKgqRAzT3DtVmUWpump",
+      "base_symbol": "NBR",
+      "price_usd": 0.12090863866860248,
+      "liquidity_usd": 704204.163102531,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1066.5207934545992,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1016731069444445,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "4ZrgmkuA966Qv1GMHhJWFZ98A4pS5FEUqh8qJom2Dczk",
+      "name": "SOL / NBR",
+      "dex": "Pump.fun",
+      "base_mint": "4vfZsszzBBMADVBzQMzWm1FmswKgqRAzT3DtVmUWpump",
+      "base_symbol": "NBR",
+      "price_usd": 0.0,
+      "liquidity_usd": 4978.331285244525,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 0.0,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1016731069444445,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "Bg9M97BGFqx9ZKSUJvepf3AFzxVa5LNnDsJnujyUeNns",
+      "name": "SOL / 1JENSEN",
+      "dex": "Pump.fun",
+      "base_mint": "DeFJKcU9Fq7wmJuhPNdTxoVi6EDbZxQK27auQqwXpump",
+      "base_symbol": "1JENSEN",
+      "price_usd": 1.6982352416501966e-06,
+      "liquidity_usd": 1344.8895096823105,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 40.14569994442222,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1213953291666667,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "2LvDZRTRwkdaUuPUJET7eDACtA9dtawutkwq3unqgQW3",
+      "name": "NBR / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "u7qboXgKrSiZZtFLRfz6xqZqi9cyZMa3cY2RS2mpump",
+      "base_symbol": "NBR",
+      "price_usd": 0.022924683321064655,
+      "liquidity_usd": 306354.44196797,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 148550.77697205424,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1300064402777779,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "Ptfzsz25dSj8DXDHexKNdWreejzyTkuqUaQdDHrgK4Z",
+      "name": "SOL / NBR",
+      "dex": "Pump.fun",
+      "base_mint": "u7qboXgKrSiZZtFLRfz6xqZqi9cyZMa3cY2RS2mpump",
+      "base_symbol": "NBR",
+      "price_usd": 6.269340004923359e-06,
+      "liquidity_usd": 4972.75551345685,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 4972.213557904716,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1302842180555555,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "6ftTTFWgokWdfDLoBR6Ntp6ZtJKM7K3tLc9cGgXmd1a3",
+      "name": "SOL / CBUCKS",
+      "dex": "Raydium CLMM",
+      "base_mint": "8sP8FtFNK8tTgAqGPSR5ay4gFK8qYx6d4UonNAY62ivN",
+      "base_symbol": "CBUCKS",
+      "price_usd": 0.0006388537754507312,
+      "liquidity_usd": 50049.18955210534,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 68233.66047163097,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.138617551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "5Fm6qKaQaWUVDRfFYcMMXiwXgUFwMhY6r6A67KqcBZ62",
+      "name": "SOL / UOF",
+      "dex": "PumpSwap",
+      "base_mint": "HLMGGWukYMLapsJuwPPnJ2FfqD2XM9DYFgB2FxSm4C6U",
+      "base_symbol": "UOF",
+      "price_usd": 7.129661838834947e-05,
+      "liquidity_usd": 117539.56683083664,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 6647283.298236167,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1422286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "6aqcS96SqGYX6uNX1yiM8xdqMsk3rRsj58h28BhVxKxR",
+      "name": "SOL / test",
+      "dex": "Pump.fun",
+      "base_mint": "8ERGkT1fuiLEaVYQLbouahkHHX8Fw6zGiMCcuyATpump",
+      "base_symbol": "test",
+      "price_usd": 1.6367516198048826e-06,
+      "liquidity_usd": 1301.1604382013038,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 276.7318232870913,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1475064402777777,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "4b4Qe1sSSDuTgoSfN1AC5zdyCXcJg9d57f6PvPwRtvP3",
+      "name": "SOL / BURNR",
+      "dex": "Pump.fun",
+      "base_mint": "9juybrqTuduTK42dGe7EHeyky5uesX3EixqtsHFepump",
+      "base_symbol": "BURNR",
+      "price_usd": 1.6455154442730507e-06,
+      "liquidity_usd": 2408.528478470445,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 2291.5782128427554,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1480619958333333,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "EdVfC9pr9fVAB7HQj6HVqzcJmoCMpwNB2RUa7YiDttVt",
+      "name": "PUMP / CallPool",
+      "dex": "Pump.fun",
+      "base_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "base_symbol": "PUMP",
+      "price_usd": 0.0023889693508651,
+      "liquidity_usd": 3880.357168149291,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 36926.5272415892,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1541731069444445,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "97D3tyLDPA1QmG7GRATtMkb7Ck1uqQ1cPuk3v2ECxpfa",
+      "name": "SOL / SOLucky",
+      "dex": "Pump.fun",
+      "base_mint": "3JBpp5dGFzhv17HDJD4S3DsksD7ggXEgTdeK37gRpump",
+      "base_symbol": "SOLucky",
+      "price_usd": 1.648083828725378e-06,
+      "liquidity_usd": 1302.8629702459896,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1486.6276846833607,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1547286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "5Psonm4oPj7KnRcK1sw5hme1Zz5iN7yBU5Fqy5bhFZno",
+      "name": "SOL / tradition",
+      "dex": "Pump.fun",
+      "base_mint": "7pmiSPycKEvHU8mACK7J8YJrhq9qof5eRGBW9AScpump",
+      "base_symbol": "tradition",
+      "price_usd": 2.345459123562747e-06,
+      "liquidity_usd": 1796.204782689204,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 25612.95774500431,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1666731069444445,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "DxZXzsb9SgdT8jm8sRHdzsv9k4M1wrdCjf3UKnF9B9RD",
+      "name": "SOL / LAMBO",
+      "dex": "Pump.fun",
+      "base_mint": "222TFtGN6Q1nURP4wQwu2JrkJMFSs96Kn1hGhMGWpump",
+      "base_symbol": "LAMBO",
+      "price_usd": 2.0169318581326723e-06,
+      "liquidity_usd": 1579.7801986484312,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 28287.18113225078,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.1908397736111112,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "8EW5WVwKd7Uh79xyeR7UWuaY6vBJSXsT6CfTnbRMm7Nu",
+      "name": "BITTY / WBTC",
+      "dex": "PumpSwap",
+      "base_mint": "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH",
+      "base_symbol": "BITTY",
+      "price_usd": 2.8114678809373317e-05,
+      "liquidity_usd": 10873.35665238637,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 83091.97774076923,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2061175513888889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "2QTD9gkLVGyPZKZkLR859ucEHHpwi4xzrKNBWZmeFuZR",
+      "name": "SOL / BITPE",
+      "dex": "Raydium CLMM",
+      "base_mint": "BFwpSShhqEhQpja57E8RieLpxEZ9NSwhgAbW6a4iffou",
+      "base_symbol": "BITPE",
+      "price_usd": 0.00043898285706467935,
+      "liquidity_usd": 41848.20548961485,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 71847.73880775117,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2094508847222223,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "9s3guqCa9fz7VAM8dYf8hhcogsyTf8DQwD1Zxs4PR3V7",
+      "name": "SOL / rabl",
+      "dex": "Pump.fun",
+      "base_mint": "D6vPhzF5mmca6jjPvSTwumm6FaA6RDLebz9t7T6Fpump",
+      "base_symbol": "rabl",
+      "price_usd": 1.6639070534995567e-06,
+      "liquidity_usd": 2090.022818660257,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 953.4963517186833,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2150064402777778,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "9cZwMC5RXEPJFNhqgmHkfoVmJzreRKCxfuzS2wA4NiA5",
+      "name": "SOL / BUCK",
+      "dex": "Pump.fun",
+      "base_mint": "8xL9dqWsHHBUJh2EnxrGwWVZvPPmQwuGxf1c35V6pump",
+      "base_symbol": "BUCK",
+      "price_usd": 1.6749389792527655e-06,
+      "liquidity_usd": 1352.5042149798624,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1788.859924454326,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2172286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "8txmXEynnuWJVLRC9P4B8886ui46k3VCUwWgx99jFe3J",
+      "name": "NBR / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "vAoGNnMNJM7HpA8Af57r4u24gSvCU2SMfW9D3kwpump",
+      "base_symbol": "NBR",
+      "price_usd": 0.005420208652577699,
+      "liquidity_usd": 148087.67247578595,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 69705.2301990555,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2216731069444444,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "B7XjUeYtfdfLMPM7LFewzyW6PvKs9T9JyE24SeH6ZhVX",
+      "name": "SOL / NBR",
+      "dex": "Pump.fun",
+      "base_mint": "vAoGNnMNJM7HpA8Af57r4u24gSvCU2SMfW9D3kwpump",
+      "base_symbol": "NBR",
+      "price_usd": 6.258175288249239e-06,
+      "liquidity_usd": 4951.099783712718,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 4963.358821110472,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2216731069444444,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "7rqjCKaP8AxT84xviU1fXjNSthKFgW9qG3A2ximyUSZw",
+      "name": "BULL / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "8C8oRUagsCuXxcBhXtuZN69vPDYDveiP15LzWPBPpump",
+      "base_symbol": "BULL",
+      "price_usd": 5.404693321202566e-05,
+      "liquidity_usd": 42989.865326785315,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 24687.095511955944,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2252842180555557,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "3JRZbiBGtjhBcRLFi7AmE9kkFYa2qXJoKCJhebvYa6u6",
+      "name": "SOL / BULL",
+      "dex": "Pump.fun",
+      "base_mint": "8C8oRUagsCuXxcBhXtuZN69vPDYDveiP15LzWPBPpump",
+      "base_symbol": "BULL",
+      "price_usd": 2.2144730283893227e-05,
+      "liquidity_usd": 4951.09978412043,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 4966.275922482136,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2252842180555557,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "9SQghEVn1ohuRz6AAUhZd6Zk4Mb2NkisHNPh89dF4Lg8",
+      "name": "NBR / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "6dHNmyqN84wpDUtw7zYuSdww3vhotS1pLeQCrEhpump",
+      "base_symbol": "NBR",
+      "price_usd": 0.001021631100351308,
+      "liquidity_usd": 63816.17325595862,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1635.0420604070266,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2311175513888888,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "tL9waYUYZ4QVK6q3wzyrd63XEjfHsAemU7mPpnauC4F",
+      "name": "SOL / NBR",
+      "dex": "Pump.fun",
+      "base_mint": "6dHNmyqN84wpDUtw7zYuSdww3vhotS1pLeQCrEhpump",
+      "base_symbol": "NBR",
+      "price_usd": 0.0,
+      "liquidity_usd": 4951.099783712718,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 0.0,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2311175513888888,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "ACeCmkejDMGxkA63jDRikeQXLavZTtPsJWA3ujwMGChN",
+      "name": "SOL / STABLES",
+      "dex": "Pump.fun",
+      "base_mint": "EGxnxYwhMBH9GJVPPU73xRzxuEsfb4BvYJeXT7nzpump",
+      "base_symbol": "STABLES",
+      "price_usd": 2.2828750821427024e-06,
+      "liquidity_usd": 1783.1659941844412,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1902.3153001023488,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2316731069444444,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "Ztys5inzkLgpu95d6AxtzuzNHQdybgecpyMy61z8vSU",
+      "name": "WBTC / HoneyBadger",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47329.62432790784,
+      "liquidity_usd": 3024.6572490176413,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 6370.206728958488,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2327842180555555,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "Acyb6iXx7BbMi3qpsSxG1nHmSPyyLg723RDAJviGnBLg",
+      "name": "SOL / MrBeast",
+      "dex": "Pump.fun",
+      "base_mint": "eHdQmoqiEo9hoaxSoDUHXxtU8GMLXyTAf26sEuZpump",
+      "base_symbol": "MrBeast",
+      "price_usd": 2.5523453789127493e-06,
+      "liquidity_usd": 2018.443622163253,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 214.71686824467946,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2386175513888888,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "8mJrbXnqLWEA8a4ZHEaMxXYVwUqVuuornTo8A5NLQCQ1",
+      "name": "SOL / fomo",
+      "dex": "Pump.fun",
+      "base_mint": "7Zm4UhmLHHEgJL2NVxgUv7PHWj86NHhZZqbymSZdpump",
+      "base_symbol": "fomo",
+      "price_usd": 2.859167915044336e-06,
+      "liquidity_usd": 2261.229912232331,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 739.9299721725714,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2463953291666667,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "95cfw3w66VPWhCPnkFyezMfRtSK2PtEWpxJtBu1pbVXJ",
+      "name": "SPCX / alex",
+      "dex": "Pump.fun",
+      "base_mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "base_symbol": "SPCX",
+      "price_usd": 135.85289149723187,
+      "liquidity_usd": 3427.221223457093,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 31976.477430650226,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2530619958333333,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FW2ymkKja6zWz6FYLSfZ8Fkk4uyzoidJEE1TesM2uxM7",
+      "name": "SOL / Bart",
+      "dex": "Pump.fun",
+      "base_mint": "GwiapagcnCBxaRPEY5PJuxgbiGCBZnwLpnE2vRvZpump",
+      "base_symbol": "Bart",
+      "price_usd": 1.8244865211884544e-06,
+      "liquidity_usd": 1443.1517590880753,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1388.8242730466943,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2533397736111112,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "BsFeJDmbQZUquWysJ3khTRc6hRAzJ8qQ4P2kRZSHkoVb",
+      "name": "PUMP / LOOONG",
+      "dex": "Pump.fun",
+      "base_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "base_symbol": "PUMP",
+      "price_usd": 0.0023879586288687,
+      "liquidity_usd": 4434.971309928611,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 28798.58135025452,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2544508847222222,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "2DVMuNGPuD3fFuNKasvmsaQJHmgqj8ZcTsvcNngmMdTv",
+      "name": "SOL / jef",
+      "dex": "Pump.fun",
+      "base_mint": "7SQ6g5hZeF3ZzZ2szxPGUGXP2jzQLPDE2JFaWvFxpump",
+      "base_symbol": "jef",
+      "price_usd": 1.727178781433213e-06,
+      "liquidity_usd": 1398.4085276617702,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 624.6066789978239,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2563953291666667,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "7j9wdGmZd9wrGWWUfFXr1gAtKfvunXNfBw2U1GtjYYXX",
+      "name": "SOL / fomo",
+      "dex": "Pump.fun",
+      "base_mint": "5e8dgivK3zdnJ5Dgso1Rj3xwrXeH1FXEJMKvpqo1pump",
+      "base_symbol": "fomo",
+      "price_usd": 2.9279970078026006e-06,
+      "liquidity_usd": 2315.458191303762,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 632.7178588965596,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.265839773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "DzETJaq3rJjs7sfMrMGFvDUSZW5hrHjMVmuez3CDh17x",
+      "name": "SOL / HBAR",
+      "dex": "Raydium CLMM",
+      "base_mint": "Bg6iQeFebAaHtWAPHcFX7w6m26naqZ7XED1EUzu9ZKcu",
+      "base_symbol": "HBAR",
+      "price_usd": 0.01226930685030032,
+      "liquidity_usd": 11959875.57275451,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 191993.08852126764,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.268339773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "BcMfgm5Jrvb8hBD9KRVci2p7sDmFK3N2Jevj78HMPxkG",
+      "name": "SOL / bandger",
+      "dex": "Pump.fun",
+      "base_mint": "8KAdJ7t1LCoKn8S3969djrjzQimaoxSwWMowxmCZpump",
+      "base_symbol": "bandger",
+      "price_usd": 1.6360342359753026e-06,
+      "liquidity_usd": 1299.7380892108524,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 8197.190469516832,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.278339773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "DN9Qdi9oLsQHeUeUt4ZHY52LripmE7p5qoRnHwTvViZ1",
+      "name": "SOL / DODGY",
+      "dex": "Pump.fun",
+      "base_mint": "71ndUSDLmEsdRadUpSLsySzTZ55XU7597yiToT4opump",
+      "base_symbol": "DODGY",
+      "price_usd": 1.7719052313052742e-06,
+      "liquidity_usd": 1405.9647115109924,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1657.0599834367858,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2797286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FjnSB4e721XWXyJ7nCN4bDmYH7NeGXxzTw19nrFnsSCp",
+      "name": "SOL / 👍",
+      "dex": "Pump.fun",
+      "base_mint": "ECJp5Lj9kiqM4f2fAifit8P6gsBwKKuowRVWyxZnpump",
+      "base_symbol": "👍",
+      "price_usd": 1.6802696092395555e-06,
+      "liquidity_usd": 1333.9428974125656,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 350.57217059801854,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2802842180555556,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "HzpyHRnHYKqWe4S33HSnk5GHusJxDty9RwhiJCnBp2fX",
+      "name": "SOL / Josie",
+      "dex": "Pump.fun",
+      "base_mint": "B1x2F1wMWTnGPgDdVo1wDK1rAYmzLAMQuFo2npnapump",
+      "base_symbol": "Josie",
+      "price_usd": 1.9371430518557884e-06,
+      "liquidity_usd": 1327.6002795465586,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1364.7369191157459,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.283617551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "51nYfkSAxfnMvpCu7iCLUTLjbgtqgFVK3UDD7mMpnvua",
+      "name": "SOL / fomo",
+      "dex": "Pump.fun",
+      "base_mint": "6fctBwvcryL6wHqMBzLVCGZZivxJ23k25SJoVbUipump",
+      "base_symbol": "fomo",
+      "price_usd": 2.9065810471326816e-06,
+      "liquidity_usd": 2333.827976023768,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 81.78692362827746,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2905619958333334,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "D8mekj9GseYYX314rptWANK25WYMcCWJrfdEMC7Y2TW2",
+      "name": "SOL / Bitty",
+      "dex": "Pump.fun",
+      "base_mint": "C6Xc9KaHBJzLDeL9ArNMZMNgF32ER497P2dAUfMSpump",
+      "base_symbol": "Bitty",
+      "price_usd": 1.655644067403161e-06,
+      "liquidity_usd": 1314.2527585312575,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 17.300034577977378,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.2913953291666667,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "94Y62aEDoapP3BReisk5qsZW14eTpC5H9dAiuZEZNMPL",
+      "name": "ENDGAME / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "6WTgMykLKoLqdjfqbE3GLSpB1nzCK9K7mjJvLDpFpump",
+      "base_symbol": "ENDGAME",
+      "price_usd": 0.00010968403634341804,
+      "liquidity_usd": 20377.780520881483,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 67249.57668516076,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3005619958333334,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "DRethEbTAjHwvMU9a4cGCW73pPTgBvquJvdgTgLWgyWm",
+      "name": "WBTC / Bitty",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47247.89860442836,
+      "liquidity_usd": 3397.6870332333033,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 55456.96746424096,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.300839773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "GSyk2Z1FvgAqAWmx63R6c4hNtawp8kGgxqViREjNSun6",
+      "name": "SOL / Bitty",
+      "dex": "Pump.fun",
+      "base_mint": "fvMaFtH13kCuLHpB5tLbqGKKJ5JCdHKCcPB1e6Vpump",
+      "base_symbol": "Bitty",
+      "price_usd": 2.659434481990113e-06,
+      "liquidity_usd": 1979.022240838396,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 24343.589435464328,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3033397736111112,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "9CAy9sXXKWLnYhzJC1U7WZXuUpfPE3YjgQapKUDX4Wbf",
+      "name": "WBTC / HYPNOTOAD",
+      "dex": "Pump.fun",
+      "base_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "base_symbol": "WBTC",
+      "price_usd": 47318.140891444935,
+      "liquidity_usd": 2571.2914793456653,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 183.34513102128105,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3180619958333333,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FMTkYadMh79QyeYLGYxs5fS9sBRQ1NG4FwMSVoGs28uv",
+      "name": "SOL / Catcoin",
+      "dex": "Pump.fun",
+      "base_mint": "ZNBxnU8ukm2nKfKAcdLF1dGBbspoWQ11HKE6XPQpump",
+      "base_symbol": "Catcoin",
+      "price_usd": 1.643018771247513e-06,
+      "liquidity_usd": 1308.3952613641086,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 18275.144383779065,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3311175513888889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "ESqZtyHvUjPU9E3nzdRaU7hcFNZt8RjyfiBGTDYbfgs3",
+      "name": "SOL / CALLBALL",
+      "dex": "Pump.fun",
+      "base_mint": "13G383EHc76enfGYGUXG9nb9SdzkK2oLUXuTi9iUpump",
+      "base_symbol": "CALLBALL",
+      "price_usd": 1.7191811514297056e-06,
+      "liquidity_usd": 1362.6710388518486,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 18179.915069165232,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3488953291666668,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "CX9rwqFnMdv7ickEmxj9jECwDU4Jw5He3CwKKAQ52anv",
+      "name": "ANT / QSI",
+      "dex": "Pump.fun",
+      "base_mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+      "base_symbol": "ANT",
+      "price_usd": 113.89778898494245,
+      "liquidity_usd": 9025.087479410475,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 8383.996902673713,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3619508847222221,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "F6MQG8jZSVD2Fzk2DzmBw6AA6pDkNp2v488sDFBq5CsS",
+      "name": "SOL / MOG",
+      "dex": "Pump.fun",
+      "base_mint": "Cyurq1zib7rX7Y9qMWEvZkLtWfXdYhhy1UhAVVmNpump",
+      "base_symbol": "MOG",
+      "price_usd": 1.679823853134456e-06,
+      "liquidity_usd": 1955.4739540239602,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1426.0467960392964,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.363339773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "BXhm1wBNopZyuQSeSFX2qMcxVXCiokfkKBv6qWWpyXSa",
+      "name": "SOL / SRC",
+      "dex": "Pump.fun",
+      "base_mint": "E7WWTBTkC7bH7F7Ep9AKoMW6mkahS4rJhbMHbzjnpump",
+      "base_symbol": "SRC",
+      "price_usd": 1.6449397427903299e-06,
+      "liquidity_usd": 1308.6125342445025,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 5922.939465135676,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3766731069444444,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "aGrU3GNTcL5dXcrUUQGU9Ueu1nZaU3KHxhUGgVzWrtw",
+      "name": "GOAT / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "BDuEX2k9PYWG3um8ineybwZ1MwbqCfZeSnsH7KFepump",
+      "base_symbol": "GOAT",
+      "price_usd": 1.637624231668048e-06,
+      "liquidity_usd": 1567.971442613586,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 34526.15598290504,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.380839773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "6XgHgZ25VAeSYX7bnCGVyxxJE5aYaKGV36EAhQWTEprz",
+      "name": "SOL / Josie",
+      "dex": "Pump.fun",
+      "base_mint": "FaH6yWYVeuEopB87kdBnAwftnHGrj6UyDniQc2ajpump",
+      "base_symbol": "Josie",
+      "price_usd": 1.9298930125327376e-06,
+      "liquidity_usd": 1517.321035800107,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1677.8326531857638,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.380839773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "BERCikbhPZztXkWpZL88CSCczKF7zpn1p5pMXwzhostx",
+      "name": "SOL / fomo",
+      "dex": "Pump.fun",
+      "base_mint": "BNqvcmr528bqe6A5se4cDNvXTWfidiy83NtejxJhpump",
+      "base_symbol": "fomo",
+      "price_usd": 2.895763968348382e-06,
+      "liquidity_usd": 2289.5911333695653,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 735.7381335649051,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3850064402777778,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "Bm1LVaSgvztMnRs3gvMzYDDLvtN3mGB4fJg8vLVHT99u",
+      "name": "SOL / CHUNGUS",
+      "dex": "Pump.fun",
+      "base_mint": "716bFmpF19mp6KsehPrgxuANg2zJcBZ6U2mGfeh3pump",
+      "base_symbol": "CHUNGUS",
+      "price_usd": 1.8614278318349978e-06,
+      "liquidity_usd": 1469.054309140883,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 3308.4224096669013,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.3991731069444444,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "BRJzSVDddhsjKT2weYDKKFV56LaS6DtRMkRKheovi7Nu",
+      "name": "PUMP / lil",
+      "dex": "Pump.fun",
+      "base_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "base_symbol": "PUMP",
+      "price_usd": 0.0023997367770130004,
+      "liquidity_usd": 2677.1089374067396,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 2075.6022885915268,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4030619958333332,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "J8MVzFeUhS3FAFJVNgD7pqAoYkNMnaTgsTa3czcNKKDu",
+      "name": "SOL / MrBeast",
+      "dex": "Pump.fun",
+      "base_mint": "G9xPHyh4HRJdQLYjrxYybDWfpcpeyBvd2mSg93kapump",
+      "base_symbol": "MrBeast",
+      "price_usd": 2.8361760488493856e-06,
+      "liquidity_usd": 1732.521674007675,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 113.13010238000996,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4163953291666667,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "8fom1DQMjQ3ZuzGKvzfZzZWU3PYGsmtoY3uAzSDyGe9P",
+      "name": "RON / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "5hGgYaEZErcUfg2JfdMs5KJeXes1qCKRAScdW6SJpump",
+      "base_symbol": "RON",
+      "price_usd": 2.9780974916581857e-05,
+      "liquidity_usd": 9803.71756504479,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 80644.02269977673,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4166731069444445,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "3NthPuitS8euSWEpXiEnqeTamcH1GqtstxYU1ZtApUkA",
+      "name": "SOL / RON",
+      "dex": "Pump.fun",
+      "base_mint": "5hGgYaEZErcUfg2JfdMs5KJeXes1qCKRAScdW6SJpump",
+      "base_symbol": "RON",
+      "price_usd": 0.0,
+      "liquidity_usd": 4940.566065626644,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 0.0,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4166731069444445,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "9uGyW45pJZ1gRh8B1oThujJ3CmznmkqQPrurh17vUSBg",
+      "name": "LFG / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "2DahZEnN1aDUNV5rTF9KD5Cuw2BYz1tMU4zqrXfNpump",
+      "base_symbol": "LFG",
+      "price_usd": 3.4680836102098295e-06,
+      "liquidity_usd": 2885.0697119778447,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 53228.781093143705,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4313953291666666,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "ARPSM7JRGtJvnnTjHHcngTf9J4XuZdNcMdY1nJQgguin",
+      "name": "SOL / CORE",
+      "dex": "Pump.fun",
+      "base_mint": "7SugRtfPk77vvAuMDgYbJ3bq9NKxmZKpJKs5p2ZMpump",
+      "base_symbol": "CORE",
+      "price_usd": 1.706050592957133e-06,
+      "liquidity_usd": 1341.4961132515746,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 10284.58125064503,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4325064402777778,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "98EURvF9Jh33V2Et9TFztwYRckw5t2MEGcyUh1YpMM3S",
+      "name": "QORE / SOL",
+      "dex": "Meteora DBC",
+      "base_mint": "3Nonjbmq9BkidrX6oRRCuAZE6eqgUZFmFNkDQ3HAqore",
+      "base_symbol": "QORE",
+      "price_usd": 1.9709960301682763e-06,
+      "liquidity_usd": 2079.0523096543125,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 6.0441695124994474,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4366731069444445,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "9KYf6s8EVqbj24Ze8DrWZ2hGR1jX7LP64ReWjFQL9pw6",
+      "name": "SOL / QuadS",
+      "dex": "Pump.fun",
+      "base_mint": "Q1vAyWnAdtj9dCVhWCbDtZN9g5nRuKasCfiX8Mupump",
+      "base_symbol": "QuadS",
+      "price_usd": 1.7204793633782132e-06,
+      "liquidity_usd": 1372.7708465158025,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 2039.513028250363,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4455619958333334,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "BDyS2M6vRaLMa4VP9KrM3nw26W3rcpK1DpnJeZmCcyAt",
+      "name": "SOL / Nina",
+      "dex": "Pump.fun",
+      "base_mint": "UGVPQiVHj4cax7hHw7nDiSakauorWDyjNfdzeGiBYMn",
+      "base_symbol": "Nina",
+      "price_usd": 1.7257211990534162e-06,
+      "liquidity_usd": 1367.351750604797,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1687.363340763098,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4519508847222222,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "AW3qXBzdrY4Dm77uHEEhpZWBo6XYkrvxhHkAq4U1Pz1v",
+      "name": "KAI / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "oY7rGhSGvq41GZHSaKbNmc2BJwz8UyoYYXyC5BUpump",
+      "base_symbol": "KAI",
+      "price_usd": 0.001689973044108234,
+      "liquidity_usd": 1200.8497968651293,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 1729.3911888692453,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4638953291666668,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "4gdx6THq2J4dpXMf6s7BTbhw3rhBMEqzJDfYvZNmbBjF",
+      "name": "SOL / KAI",
+      "dex": "Pump.fun",
+      "base_mint": "oY7rGhSGvq41GZHSaKbNmc2BJwz8UyoYYXyC5BUpump",
+      "base_symbol": "KAI",
+      "price_usd": 0.0,
+      "liquidity_usd": 4929.546365077308,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 0.0,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4638953291666668,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "ENLqioUouKPNBENUqZ98rbpH6anZoycKfhRdUf7Fuan7",
+      "name": "TESLA / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+      "base_symbol": "TESLA",
+      "price_usd": 4.153496643820629e-05,
+      "liquidity_usd": 39866.425085137445,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 242341.1548003819,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4752842180555557,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "1HQvdZEnbkbJWyYoGpfL2XUFTVaW8DRMZTg2bMUDYBN",
+      "name": "SOL / TESLA",
+      "dex": "Pump.fun",
+      "base_mint": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+      "base_symbol": "TESLA",
+      "price_usd": 1.7671235752165735e-05,
+      "liquidity_usd": 4929.546366527083,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 47.866349071032886,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.478339773611111,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "48ioVNuxuKiYE3KijFEdMt4xj8hzWEtoVpWHN46gpfo5",
+      "name": "SOL / MemeCoin",
+      "dex": "PumpSwap",
+      "base_mint": "G471QamsF6ucrcBg6n3XsBx35qG8FfuDFAgjugVZVUzp",
+      "base_symbol": "MemeCoin",
+      "price_usd": 6.570733383041898e-05,
+      "liquidity_usd": 29518.076032124205,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 125041.432219675,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4938953291666666,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "7b2p5puXe5QV3EKEHzQD8ZBhj7PhbHXC2GLhyM9CpGrj",
+      "name": "SOL / SOLucky",
+      "dex": "Pump.fun",
+      "base_mint": "hV7oyjWofWLBTecyw6xvagVQ6s8YZi6NRYwgLBNpump",
+      "base_symbol": "SOLucky",
+      "price_usd": 2.2304694215105464e-05,
+      "liquidity_usd": 4924.39232717263,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 4727.372166539985,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.4947286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "6fBDno2ynghNn1iVRTDeRy7eZZ5WhH4KsmCojpZUGLV5",
+      "name": "SOL / BURGER",
+      "dex": "Pump.fun",
+      "base_mint": "BjJkj3nGBpdfQdCNHFzZCTn1F7gcBjjhEqdzeT4bpump",
+      "base_symbol": "BURGER",
+      "price_usd": 1.915578257234032e-06,
+      "liquidity_usd": 1507.085259137175,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 30585.402095326954,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.5047286625,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "FEkFJMw1mfPBKt5zHZCUjEK8U3USQGw9gApwZFMDrrp2",
+      "name": "BURGER / SOL",
+      "dex": "PumpSwap",
+      "base_mint": "BwdHGS4v59ZL3KEy1qF1iW7vBksQE5SD7nhZe5QRpump",
+      "base_symbol": "BURGER",
+      "price_usd": 3.45166267606741e-05,
+      "liquidity_usd": 33394.004808734964,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 2129.5555391644057,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.513617551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    },
+    {
+      "pool_address": "53WwLmXZZQz7ibrdYNwjP2GrJcP4QFFdKEKFBheHVZry",
+      "name": "SOL / BURGER",
+      "dex": "Pump.fun",
+      "base_mint": "BwdHGS4v59ZL3KEy1qF1iW7vBksQE5SD7nhZe5QRpump",
+      "base_symbol": "BURGER",
+      "price_usd": 0.0,
+      "liquidity_usd": 4918.943560802147,
+      "dx_liquidity_usd": null,
+      "volume_24h_usd": 0.0,
+      "dx_volume_24h_usd": null,
+      "fdv_usd": null,
+      "age_hours": 1.513617551388889,
+      "sources": [
+        "DexPaprika"
+      ],
+      "liq_divergence_pct": null,
+      "liq_divergent": null
+    }
+  ],
+  "duplicate_symbols": {
+    "MOONCAT": [
+      "BF6QZd1yM5RYVCkgqBpWzaNZemrcU3vnNWVx63WhETCH",
+      "G5gZzvvEy2XndZTwhGMh4BbMavfviMt15REivFXdpump",
+      "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
+    ],
+    "SOLUCKY": [
+      "2KmaXdgcksF3ZHPgtbiL1u7ExwZWyojA165Tm2xUpump",
+      "3JBpp5dGFzhv17HDJD4S3DsksD7ggXEgTdeK37gRpump",
+      "GmkL47Q9KHtioeceb3HAkwgsh4H7ALiq4Uu1Jv23pump",
+      "hV7oyjWofWLBTecyw6xvagVQ6s8YZi6NRYwgLBNpump"
+    ],
+    "NBR": [
+      "4vfZsszzBBMADVBzQMzWm1FmswKgqRAzT3DtVmUWpump",
+      "6dHNmyqN84wpDUtw7zYuSdww3vhotS1pLeQCrEhpump",
+      "u7qboXgKrSiZZtFLRfz6xqZqi9cyZMa3cY2RS2mpump",
+      "vAoGNnMNJM7HpA8Af57r4u24gSvCU2SMfW9D3kwpump"
+    ],
+    "BITTY": [
+      "C6Xc9KaHBJzLDeL9ArNMZMNgF32ER497P2dAUfMSpump",
+      "JBuYExmuAZjsjRGfuK3mU87Mc1VEt12fR9puT6bHETCH",
+      "fvMaFtH13kCuLHpB5tLbqGKKJ5JCdHKCcPB1e6Vpump"
+    ],
+    "MRBEAST": [
+      "G9xPHyh4HRJdQLYjrxYybDWfpcpeyBvd2mSg93kapump",
+      "eHdQmoqiEo9hoaxSoDUHXxtU8GMLXyTAf26sEuZpump"
+    ],
+    "FOMO": [
+      "5e8dgivK3zdnJ5Dgso1Rj3xwrXeH1FXEJMKvpqo1pump",
+      "6fctBwvcryL6wHqMBzLVCGZZivxJ23k25SJoVbUipump",
+      "7Zm4UhmLHHEgJL2NVxgUv7PHWj86NHhZZqbymSZdpump",
+      "BNqvcmr528bqe6A5se4cDNvXTWfidiy83NtejxJhpump"
+    ],
+    "JOSIE": [
+      "B1x2F1wMWTnGPgDdVo1wDK1rAYmzLAMQuFo2npnapump",
+      "FaH6yWYVeuEopB87kdBnAwftnHGrj6UyDniQc2ajpump"
+    ],
+    "BURGER": [
+      "BjJkj3nGBpdfQdCNHFzZCTn1F7gcBjjhEqdzeT4bpump",
+      "BwdHGS4v59ZL3KEy1qF1iW7vBksQE5SD7nhZe5QRpump"
+    ]
+  },
+  "brand_symbol_hits": {
+    "TESLA": [
+      "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump"
+    ]
+  },
+  "scored": [
+    {
+      "name": "SOL / Rocket Cat",
+      "score": {
+        "score": 22,
+        "verdict": "LOLOS",
+        "reasons": [
+          [
+            0,
+            "Likuiditas sehat $60,739"
+          ],
+          [
+            12,
+            "Pool baru 60 menit — belum ada riwayat perilaku"
+          ],
+          [
+            4,
+            "Volume 24j 4.4× likuiditas — aktivitas tinggi relatif terhadap kedalaman"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "GaKqryxU5w1NMLv5CfJ3EujH4XzXda46wx7XXYei2ujz",
+        "name": "SOL / Rocket Cat",
+        "dex": "PumpSwap",
+        "base_mint": "4k8VDSj7bfYmD6nGPH5hEsV7Kw2FusVfNLHjBjJVbycW",
+        "base_symbol": "Rocket Cat",
+        "price_usd": 7.463995378727193e-05,
+        "liquidity_usd": 60739.178339569975,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 268706.7365270159,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": null,
+        "age_hours": 0.9986175513888889,
+        "sources": [
+          "DexPaprika"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "SOL / HNDL",
+      "score": {
+        "score": 22,
+        "verdict": "LOLOS",
+        "reasons": [
+          [
+            0,
+            "Likuiditas sehat $99,442"
+          ],
+          [
+            8,
+            "Pool muda 1.0 jam"
+          ],
+          [
+            8,
+            "Volume 24j 33.3× likuiditas — pola tidak wajar, waspadai wash trading"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "GBdTHCB8f3tqczGtvCXGAYwg8hJvVxc4LoKVd2a7ikTM",
+        "name": "SOL / HNDL",
+        "dex": "PumpSwap",
+        "base_mint": "G6Gas69GuXhD5UQdZTDNhBFnmvvtsSmiSWiUoQRNDfT",
+        "base_symbol": "HNDL",
+        "price_usd": 6.845419150265025e-05,
+        "liquidity_usd": 99441.55808599282,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 3308252.7628779034,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": null,
+        "age_hours": 1.0000064402777777,
+        "sources": [
+          "DexPaprika"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "MOONCAT / SOL",
+      "score": {
+        "score": 28,
+        "verdict": "LOLOS",
+        "reasons": [
+          [
+            10,
+            "Likuiditas tipis $10,500"
+          ],
+          [
+            12,
+            "Pool baru 1 menit — belum ada riwayat perilaku"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "6XVaMW6WSyRn6tZif6LbxTpjp3CAAZH9MwoGbczPPmyU",
+        "name": "MOONCAT / SOL",
+        "dex": "pumpswap",
+        "base_mint": "3DNDM1nHE3xSckGo3yw5zUY7ry2vmGMxeHxpAGumHkhB",
+        "base_symbol": null,
+        "price_usd": 4.480571104e-05,
+        "liquidity_usd": 10500.0757,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 242.1224249494,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": 44805.71104,
+        "age_hours": 0.009545589444444445,
+        "sources": [
+          "CoinGecko"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "$MFRG / SOL",
+      "score": {
+        "score": 36,
+        "verdict": "WASPADA",
+        "reasons": [
+          [
+            18,
+            "Likuiditas kecil $1,235 — keluar posisi akan menggerakkan harga besar"
+          ],
+          [
+            12,
+            "Pool baru 1 menit — belum ada riwayat perilaku"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "3cqDTSG7rQeYRRR3TGEBsrah4Sf7Qxj1MqCF36cNd1Jd",
+        "name": "$MFRG / SOL",
+        "dex": "pump-fun",
+        "base_mint": "9Syp1HnrvEr4znedBQG7ePy9UeCPRDozsth8B2Adpump",
+        "base_symbol": null,
+        "price_usd": 5.109789515e-06,
+        "liquidity_usd": 1235.3528,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 131.3866835278,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": 10219.57903,
+        "age_hours": 0.007045582222222222,
+        "sources": [
+          "CoinGecko"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "Fatmaxxer / SOL",
+      "score": {
+        "score": 36,
+        "verdict": "WASPADA",
+        "reasons": [
+          [
+            18,
+            "Likuiditas kecil $2,057 — keluar posisi akan menggerakkan harga besar"
+          ],
+          [
+            12,
+            "Pool baru 1 menit — belum ada riwayat perilaku"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "3cGf9sBP76dQBdpB9Xp74djTfsw4vmTSiVHzCnk5jzwy",
+        "name": "Fatmaxxer / SOL",
+        "dex": "pump-fun",
+        "base_mint": "7RoCzDJPHc73PdTp2LSPjuevdpmug33oXgkFPW1Cpump",
+        "base_symbol": null,
+        "price_usd": 3.262513326e-06,
+        "liquidity_usd": 2057.4794,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 205.8521962647,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": 6525.026652,
+        "age_hours": 0.007878920833333334,
+        "sources": [
+          "CoinGecko"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "dogbaton / SOL",
+      "score": {
+        "score": 36,
+        "verdict": "WASPADA",
+        "reasons": [
+          [
+            18,
+            "Likuiditas kecil $3,401 — keluar posisi akan menggerakkan harga besar"
+          ],
+          [
+            12,
+            "Pool baru 1 menit — belum ada riwayat perilaku"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "63aB5H7kLxAjutT4BscW9dPrfZHL1auJyFoJTuXK6Lue",
+        "name": "dogbaton / SOL",
+        "dex": "pump-fun",
+        "base_mint": "CtF62SYXGSwAcVLRAUj3F8zUp4sbRumgD8GRoPV2pump",
+        "base_symbol": null,
+        "price_usd": 1.030699947e-06,
+        "liquidity_usd": 3401.0862,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 164.2116274911,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": 2061.399894,
+        "age_hours": 0.009545591666666667,
+        "sources": [
+          "CoinGecko"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "BARKO / SOL",
+      "score": {
+        "score": 36,
+        "verdict": "WASPADA",
+        "reasons": [
+          [
+            18,
+            "Likuiditas kecil $1,594 — keluar posisi akan menggerakkan harga besar"
+          ],
+          [
+            12,
+            "Pool baru 1 menit — belum ada riwayat perilaku"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "Fs9G9xmS2FTTkEsgGnZifYRSKkWVQeXSpzzSvYtBXnaB",
+        "name": "BARKO / SOL",
+        "dex": "pump-fun",
+        "base_mint": "EFtFvT7HtpwseeSwfDxHTGSHSLk64qzQY82ohTpJhRYD",
+        "base_symbol": null,
+        "price_usd": 1.659702521e-06,
+        "liquidity_usd": 1594.3716,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 433.8108999491,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": 1659.702521,
+        "age_hours": 0.010101148888888889,
+        "sources": [
+          "CoinGecko"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "MOONCAT / WBTC",
+      "score": {
+        "score": 40,
+        "verdict": "WASPADA",
+        "reasons": [
+          [
+            18,
+            "Likuiditas kecil $2,315 — keluar posisi akan menggerakkan harga besar"
+          ],
+          [
+            8,
+            "Pool muda 1.0 jam"
+          ],
+          [
+            8,
+            "Volume 24j 12.5× likuiditas — pola tidak wajar, waspadai wash trading"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "3J8QzZoqdMcPd3nTHpDSAG3nxR1GFSR21JiKEa8PTy5G",
+        "name": "MOONCAT / WBTC",
+        "dex": "Meteora DAAM V2",
+        "base_mint": "BF6QZd1yM5RYVCkgqBpWzaNZemrcU3vnNWVx63WhETCH",
+        "base_symbol": "MOONCAT",
+        "price_usd": 1.1950592063188277e-06,
+        "liquidity_usd": 2314.518656698526,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 28833.707525784794,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": null,
+        "age_hours": 1.0025064402777777,
+        "sources": [
+          "DexPaprika"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "BZORG / SOL",
+      "score": {
+        "score": 42,
+        "verdict": "WASPADA",
+        "reasons": [
+          [
+            18,
+            "Likuiditas kecil $1,296 — keluar posisi akan menggerakkan harga besar"
+          ],
+          [
+            12,
+            "Pool baru 1 menit — belum ada riwayat perilaku"
+          ],
+          [
+            6,
+            "Volume 24 jam nyaris nol ($1.71) — pool sepi, harga mudah digerakkan satu transaksi"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "CfLjuJbwZcUwPPumFdZVruJ1JRboGc9ivGn3tnxnW8Nn",
+        "name": "BZORG / SOL",
+        "dex": "pump-fun",
+        "base_mint": "FqPm8WYn4phds3yD3JPVQZksTA46bTPyR63T6VRomLAL",
+        "base_symbol": null,
+        "price_usd": 1.63374377e-06,
+        "liquidity_usd": 1295.72974977673,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 1.7114702405,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": 1633.74377,
+        "age_hours": 0.0048233525,
+        "sources": [
+          "CoinGecko"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    },
+    {
+      "name": "BetOnBlak / SOL",
+      "score": {
+        "score": 42,
+        "verdict": "WASPADA",
+        "reasons": [
+          [
+            18,
+            "Likuiditas kecil $1,055 — keluar posisi akan menggerakkan harga besar"
+          ],
+          [
+            12,
+            "Pool baru 1 menit — belum ada riwayat perilaku"
+          ],
+          [
+            6,
+            "Volume 24 jam nyaris nol ($14.21) — pool sepi, harga mudah digerakkan satu transaksi"
+          ],
+          [
+            6,
+            "Konsentrasi holder: tidak ada data — CoinGecko belum mengindeks holder token baru dan RPC membatasi getTokenLargestAccounts run ini (HTTP Error 429: Too Many Requests) (+6 ketidakpastian)"
+          ],
+          [
+            0,
+            "Mint authority sudah dicabut (supply tetap)"
+          ],
+          [
+            0,
+            "Freeze authority tidak ada"
+          ]
+        ],
+        "hard_fail": false,
+        "stablecoin": null
+      },
+      "pool": {
+        "pool_address": "6CDYtdox6xkX5hFkmp81VsJvUyRWE32Wj6TvWNSQHayY",
+        "name": "BetOnBlak / SOL",
+        "dex": "pump-fun",
+        "base_mint": "HVjpm2B31drByGPm1qnWnvGtaVDr7KRYETetjLuYpump",
+        "base_symbol": null,
+        "price_usd": 1.646065767e-06,
+        "liquidity_usd": 1055.1923,
+        "dx_liquidity_usd": null,
+        "volume_24h_usd": 14.2102993067,
+        "dx_volume_24h_usd": null,
+        "fdv_usd": 3292.131534,
+        "age_hours": 0.007045585277777778,
+        "sources": [
+          "CoinGecko"
+        ],
+        "liq_divergence_pct": null,
+        "liq_divergent": null
+      }
+    }
+  ]
+}

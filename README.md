@@ -1,9 +1,24 @@
-# RadarSol — penjaga pool baru Solana berbahasa Indonesia
+# RadarSol — peringatan dini rug & manipulasi pool Solana untuk agen AI
 
-Agent riset yang menyaring pool Solana yang baru lahir, memeriksa risiko
-mint-nya langsung ke chain, dan menulis brief yang setiap angkanya bisa
-ditelusur ke sumbernya. Dibangun untuk track **AI Agents** di hackathon
+Agent riset berbahasa Indonesia yang memberi agen AI (dan manusia di
+belakangnya) bacaan risiko pool Solana yang baru lahir — bukan dari satu
+sumber pasar, melainkan dari **dua sumber independen yang saling
+mengoreksi**: CoinGecko dan DexPaprika, ditambah pemeriksaan mint
+langsung ke chain. Dibangun untuk track **AI Agents** di hackathon
 CoinGecko Long Tail (Superteam Earn).
+
+Kenapa dua sumber? Karena satu sumber bisa berbohong tanpa berniat
+bohong. Live run 11 Des 2026 membuktikannya dengan angka: dari 31 pool
+yang terlihat di kedua sumber, 10 menunjukkan divergensi likuiditas
+>30% — termasuk BULL/SOL yang dibaca CoinGecko $1.625 tetapi
+DexPaprika $42.990 (divergensi 96,2%), dan sembilan pool pump.fun yang
+dibaca CoinGecko $0 padahal cadangan kurvanya $4.941–$9.371. RadarSol
+menampilkan divergensi itu sebagai sinyal manipulasi/ketidakpastian,
+bukan menyembunyikannya; 21 pool lain sepakat dalam <2–28%, jadi
+flag-nya selektif. Outputnya terstruktur per faktor (skor 0–100 +
+alasan tertulis + label sumber per angka) agar bisa dikonsumsi agen
+lain, bukan hanya dibaca manusia. Bukti lengkap:
+`docs/live-run-20261211.md`.
 
 RadarSol adalah alat riset read-only: tidak melakukan trading, tidak
 menandatangani transaksi, tidak memegang dana, dan tidak memberi saran
@@ -84,7 +99,7 @@ CoinGecko di `mock/fixtures.py` dan selalu dilabeli `[mock fixture]`.
 Data pasar disediakan oleh CoinGecko. Atribusi tampil di setiap output
 CLI dan brief HTML.
 
-## Sumber data kedua: DexPaprika (pilot 10 Des 2026)
+## Sumber data kedua: DexPaprika (pilot 10 Des 2026, bukti live 11 Des 2026)
 
 RadarSol punya celah yang kami temukan sendiri di live run 7 Des: scout
 hanya secepat indeksasi CoinGecko — pool yang belum masuk indeks
@@ -120,6 +135,19 @@ skema Bearer). Mode mock memuat fixture DexPaprika berbentuk respons
 asli — termasuk satu pool khusus-DexPaprika dan satu divergensi
 likuiditas — sehingga jalur gabungnya teruji offline di
 `tests/test_dexpaprika.py`.
+
+**Bukti live 11 Des 2026** (key gratis aktif, `docs/live-run-20261211.md`):
+scout dua sumber menilai 10 pool termasuk 3 pool khusus-DexPaprika
+(Rocket Cat/SOL $60.739 dan HNDL/SOL $99.442, keduanya 22 LOLOS —
+HNDL dengan peringatan volume 33,3× likuiditas). Run divergensi pada
+31 pool yang terlihat di kedua sumber menemukan 10 divergensi
+likuiditas >30%: terkuat BULL/SOL (CoinGecko $1.625 vs DexPaprika
+$42.990, 96,2%) dan sembilan pool pump.fun yang dibaca CoinGecko $0
+vs cadangan kurva $4.941–$9.371 di DexPaprika. Divergensi volume tanpa
+divergensi likuiditas juga tertangkap (MOONCAT/WBTC: volume berbeda
+10×, likuiditas sepakat 2,4%) — sinyal wash yang tak terlihat dari
+satu sumber. Simbol nama-ganda pada mint berbeda terdeteksi di jendela
+yang sama (MOONCAT 3 mint, SOLUCKY/NBR/FOMO masing-masing 4).
 
 ## How Solana is used
 
