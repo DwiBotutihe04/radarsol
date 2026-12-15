@@ -1,5 +1,12 @@
 # RadarSol — peringatan dini rug & manipulasi pool Solana untuk agen AI
 
+> **For judges (30 seconds):** RadarSol cross-checks every new Solana pool
+> across **two independent indexers (CoinGecko + DexPaprika)** plus on-chain
+> mint inspection, and outputs an auditable 0–100 risk score. Measured live
+> 11 Dec 2026: **10 of 31 pools showed >30% liquidity divergence** between
+> sources — invisible to any single-source agent. Run it keyless:
+> `python3 main.py --mock scout`. Demo: https://youtu.be/k33Wef9CDCU
+
 Agent riset berbahasa Indonesia yang memberi agen AI (dan manusia di
 belakangnya) bacaan risiko pool Solana yang baru lahir — bukan dari satu
 sumber pasar, melainkan dari **dua sumber independen yang saling

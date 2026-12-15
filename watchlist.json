@@ -1,0 +1,48 @@
+{
+  "mints": [
+    "FrrhyEYsxygXtUkJo5FeHkU5BwWYscgHz9yfxMfQpnwR",
+    "9JHg4xVMH6atNjAkuhD89E6xUdJK9SNDDfJUHWgRpump",
+    "PbRGss2Nh2y9ofTP16bGYMCn8B9YWX3jn28Doodpump",
+    "HG2mMunkUs2CxeLrBctxSwrLV1u3vdxbuBnu62pJ33W1",
+    "ELzzri8sjwwcQiad2ys6mVSrX5r4wkaSYN152u3Vup5c"
+  ],
+  "price_threshold_pct": 30.0,
+  "liquidity_threshold_pct": 40.0,
+  "state": {
+    "FrrhyEYsxygXtUkJo5FeHkU5BwWYscgHz9yfxMfQpnwR": {
+      "price_usd": 4.277785022e-06,
+      "liquidity_usd": 0.0008223700859823878,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "seen_at": "2026-12-09 01:15 UTC"
+    },
+    "9JHg4xVMH6atNjAkuhD89E6xUdJK9SNDDfJUHWgRpump": {
+      "price_usd": 1.707290165e-06,
+      "liquidity_usd": 1354.051829740338,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "seen_at": "2026-12-09 01:15 UTC"
+    },
+    "PbRGss2Nh2y9ofTP16bGYMCn8B9YWX3jn28Doodpump": {
+      "price_usd": 1.666094369e-06,
+      "liquidity_usd": 1418.2956219980397,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "seen_at": "2026-12-09 01:15 UTC"
+    },
+    "HG2mMunkUs2CxeLrBctxSwrLV1u3vdxbuBnu62pJ33W1": {
+      "price_usd": 4.144230647e-06,
+      "liquidity_usd": 5.990195921969266e-06,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "seen_at": "2026-12-09 01:15 UTC"
+    },
+    "ELzzri8sjwwcQiad2ys6mVSrX5r4wkaSYN152u3Vup5c": {
+      "price_usd": 0.0002414472476,
+      "liquidity_usd": 11259.523886359839,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "seen_at": "2026-12-09 01:15 UTC"
+    }
+  }
+}
